@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Deployment / local files
+debug_retrieval.py
+demo.py
+test_system.py
+DEPLOYMENT.md
+env_example.txt
+
+# OS-specific
+.DS_Store
+Thumbs.db
